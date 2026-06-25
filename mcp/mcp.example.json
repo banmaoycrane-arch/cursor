@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "example-server": {
+      "comment": "这是一个示例，请替换成你实际使用的 MCP 服务",
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-example"],
+      "env": {}
+    }
+  }
+}
