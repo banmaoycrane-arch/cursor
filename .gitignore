@@ -1,0 +1,6 @@
+# 含真实密钥的 MCP 配置不要提交
+mcp/mcp.json
+
+# 系统文件
+.DS_Store
+Thumbs.db
